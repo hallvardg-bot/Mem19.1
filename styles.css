@@ -1,0 +1,62 @@
+:root{
+  --bg:#f5ede3;
+  --panel:#fff9f3;
+  --line:#ead4bb;
+  --text:#7b2d06;
+  --muted:#cf8f62;
+  --primary1:#ffa61f;
+  --primary2:#f06a08;
+  --buttonText:#fff7ef;
+  --shadow:0 10px 30px rgba(166,102,37,.14);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:#6a2c0a}
+button,input,select,textarea{font:inherit}
+.app-shell{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+.screen{display:none}.screen.active{display:block}
+.hidden{display:none!important}
+
+.home-frame{position:relative;max-width:680px;margin:0 auto}
+.home-reference{display:block;width:100%;height:auto;border-radius:28px;box-shadow:var(--shadow)}
+.hotspot{position:absolute;left:14%;width:72%;border:none;background:transparent;cursor:pointer;border-radius:999px}
+.hotspot-primary{top:48.3%;height:6.8%}
+.hotspot-secondary{top:58.2%;height:6.8%}
+.library-chip,.draft-chip{position:absolute;top:2%;border:1px solid rgba(123,45,6,.15);background:rgba(255,249,243,.92);backdrop-filter:blur(5px);color:#7e4319;border-radius:999px;padding:10px 16px;cursor:pointer;box-shadow:var(--shadow);font-weight:700}
+.library-chip{right:2%}
+.draft-chip{left:2%}
+
+.subhead{display:flex;align-items:flex-start;gap:14px;margin-bottom:16px}
+.subhead h1{margin:0;font-size:34px;color:var(--text)}
+.subhead p{margin:4px 0 0;color:#9d6d4a}
+.back-btn,.mini-btn,.file-btn{border:1px solid var(--line);background:var(--panel);color:#7e4319;border-radius:16px;padding:12px 16px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.mini-btn.primary{background:linear-gradient(180deg,var(--primary1),var(--primary2));color:var(--buttonText);border:none}
+
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:28px;padding:18px;box-shadow:var(--shadow);margin-bottom:16px}
+.compact-panel{padding:16px}
+.field{display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
+.field span{font-weight:700;color:#8d4d1a}
+input,select,textarea{width:100%;border:1px solid var(--line);border-radius:18px;padding:14px 16px;background:#fff;color:#4f2a14}
+textarea{resize:vertical}
+.editor-summary,.player-actions,.library-actions,.sheet-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.pill{display:flex;gap:10px;align-items:center;padding:10px 14px;border-radius:18px;background:#fff4e8;border:1px solid var(--line)}
+.pill strong{font-size:20px}
+.section-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}.section-head h2{margin:0}
+.map-panel{padding:10px}.map{height:380px;border-radius:22px;overflow:hidden}.full-map{height:62vh;min-height:420px}.map.small{height:300px}
+.empty{padding:18px;border:1px dashed var(--line);border-radius:18px;color:#9d6d4a;background:#fffaf5}
+.stop-row,.tour-row{padding:14px;border:1px solid var(--line);border-radius:18px;background:#fff;margin-bottom:12px}
+.row-title{font-weight:800;color:#6e2e09;font-size:20px;margin-bottom:6px}
+.row-meta{color:#9d6d4a;margin-bottom:10px}.row-actions{display:flex;gap:8px;flex-wrap:wrap}
+.muted{color:#9d6d4a}
+.media-preview img,.content-box img{max-width:100%;border-radius:18px;display:block}
+.media-preview video,.content-box video{width:100%;border-radius:18px}
+.content-box{min-height:120px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px}
+.arrival{padding:12px 14px;background:#fff4dd;border:1px solid #f1c27c;border-radius:16px;margin-bottom:12px;font-weight:800;color:#8f4f0b}
+.modal{position:fixed;inset:0;background:rgba(56,24,5,.38);display:flex;align-items:flex-end;justify-content:center;padding:16px;z-index:1000}.sheet{width:min(760px,100%);max-height:92vh;overflow:auto;background:var(--panel);border-radius:28px;padding:20px;box-shadow:0 16px 40px rgba(0,0,0,.24)}
+.sheet-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:12px}.sheet-head h2{margin:0;color:var(--text)}
+
+@media (max-width:640px){
+  .app-shell{padding:12px 10px 40px}
+  .subhead h1{font-size:28px}
+  .full-map{height:56vh;min-height:360px}
+  .library-chip,.draft-chip{padding:8px 12px;font-size:14px}
+}
